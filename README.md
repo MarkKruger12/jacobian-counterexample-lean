@@ -1,5 +1,7 @@
 # A Lean check of the three-variable Jacobian counterexample
 
+DOI: [10.5281/zenodo.25778345](https://doi.org/10.5281/zenodo.25778345) (all versions)
+
 The Jacobian conjecture said that a polynomial map whose Jacobian determinant is a nonzero constant
 can always be undone by another polynomial map. Levent Alpöge announced a counterexample in three
 variables in July 2026, credited to Claude (Anthropic).
