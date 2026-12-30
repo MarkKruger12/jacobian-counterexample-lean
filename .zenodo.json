@@ -1,0 +1,12 @@
+{
+  "title": "A Lean check of the three-variable Jacobian counterexample",
+  "upload_type": "software",
+  "description": "<p>A replication, not a new result. In July 2026 Levent Alpöge announced a counterexample to the Jacobian conjecture in three variables, credited to Claude (Anthropic). This package checks that map in Lean 4 with Mathlib: the Jacobian determinant is the constant -2, three different points have the same image, and no polynomial map undoes it. A notebook also confirms that Lean rejects two altered copies, and repeats the arithmetic with SymPy.</p><p>Earlier public Lean checks of the same map exist and are listed in the README; alerad/alpoge-lean (doi:10.5281/zenodo.21461528) goes much further. Nothing here addresses the two-variable case.</p><p>Code and text were written with Claude (Anthropic) at the author's direction.</p>",
+  "creators": [
+    {"name": "Kruger, Mark David Louise", "affiliation": "XTP Technologies"}
+  ],
+  "access_right": "open",
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": ["Jacobian conjecture", "Lean 4", "Mathlib", "counterexample", "formal verification", "polynomial map"]
+}

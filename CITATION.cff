@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "A Lean check of the three-variable Jacobian counterexample"
+message: "A replication. The counterexample was announced by Levent Alpöge in July 2026."
+type: software
+authors:
+  - family-names: Kruger
+    given-names: "Mark David Louise"
+    affiliation: "XTP Technologies"
+version: "1.0.0"
+date-released: "2026-12-29"
+license: MIT
+repository-code: "https://github.com/MarkKruger12/jacobian-counterexample-lean"
+keywords:
+  - Jacobian conjecture
+  - Lean 4
+  - Mathlib
+  - counterexample
+  - formal verification
